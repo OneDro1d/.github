@@ -1,4 +1,4 @@
-<img src="[profile/assets/onedroid-wordmark.png](https://github.com/organizations/OneDro1d/settings/profile)" alt="OneDro1d" width="360">
+<img src="https://github.com/organizations/OneDro1d/settings/profile" alt="OneDro1d" width="360">
 
 # OneDro1d
 
