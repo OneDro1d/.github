@@ -1,10 +1,15 @@
 # OneDroid
 
-**Keep your AI honest.**
+**AI agents you can check and hold to account.**
 
-Don't trust it. Check it.
+Made to order. Checked before it's done. Run by a person you can name.
 
-OneDroid checks AI work against its evidence and gives you a signed record anyone can verify.
+OneDroid builds turnkey AI agents for executives, knowledge workers and small businesses, starting with
+[OneDroid Exec](https://onedroid.ai/exec), an AI chief of staff you can check. Every OneDroid agent makes three
+promises: your data stays yours, its work is checked before it is called done, and it answers to a named person.
+
+The parts inside the agents are products of their own, and several are open source here. If you build agents
+yourself, use them in yours: [what's under the hood](https://onedroid.ai/#under-the-hood).
 
 *OneDroid is unrelated to Android or to Android app projects that share the name.*
 
