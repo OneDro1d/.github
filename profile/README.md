@@ -2,14 +2,18 @@
 
 **AI agents you can check and hold to account.**
 
-Made to order. Checked before it's done. Answerable to a person you name.
+The agents are free. The test is what we sell.
 
-OneDroid makes AI agents to order, starting with [OneDroid Exec](https://onedroid.ai/exec), an AI chief of staff
-you can check, offered in pilots. We build every OneDroid agent to keep three promises: your data stays yours, its
-work is checked before it is called done, and it answers to a named person.
+Take our agents as open-source kits, install them yourself, and do what you want with them. Every OneDroid agent is built
+to keep three promises: your data stays yours, its work is checked before it is called done, and it answers to a named
+person. You can install OneDroid Indie and the Dark Factory kits today. [OneDroid Exec](https://onedroid.ai/exec), an AI
+chief of staff, comes next and is not out yet.
 
-The parts inside the agents are products of their own, and several are open source here. If you build agents
-yourself, use them in yours: [what's under the hood](https://onedroid.ai/#under-the-hood).
+When somebody else has to trust your agent, [we test it](https://onedroid.ai/#agent-test) as a third party, whoever made
+it: what was tested, what came out, and the evidence for each result. We never call an agent safe. We don't build or run
+agents for customers.
+
+The parts inside the agents are products of their own: [what's under the hood](https://onedroid.ai/#under-the-hood).
 
 *OneDroid is unrelated to Android or to Android app projects that share the name.*
 
